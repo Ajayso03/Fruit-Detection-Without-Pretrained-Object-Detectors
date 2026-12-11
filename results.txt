@@ -1,0 +1,6 @@
+FRUIT DETECTION REPORT
+======================
+
+Apples detected: 5
+Oranges detected: 5
+Total objects: 10
